@@ -36,7 +36,7 @@ Android 版可以自願看廣告換偷薪幣。你按下按鈕之前，不會載
 
 這些資料用於投放廣告、衡量成效和防止詐騙。我們不會把薪資、如廁紀錄、心情答案、暱稱或帳號傳給廣告服務。
 
-目前的測試版只播 Google 測試廣告。公開版播放正式廣告前，會在法律要求的地區先詢問你是否同意，你也能在 App 內更改選擇。你還可以在 Android 設定中重設或刪除廣告 ID。
+每次開啟 Android 版時，App 會連線到 Google，更新廣告同意狀態，並確認是否需要詢問你。這時不會載入廣告，也不會顯示視窗。連線會讓 Google 取得 IP 位址和裝置資訊。你第一次按下看廣告的按鈕時，如果當地法律要求，會先顯示 Google 的同意視窗。不同意也能正常玩遊戲。之後你仍可自願看廣告領獎勵，這些廣告不會個人化。需要提供選擇的地區，可隨時到「設定 → 廣告隱私選項」更改。你還可以在 Android 設定中重設或刪除廣告 ID。測試版只播 Google 測試廣告。
 
 看看 [Google 如何使用合作夥伴網站或 App 的資料]({P})。
 
@@ -66,7 +66,7 @@ Android 版可以自願看廣告換偷薪幣。你按下按鈕之前，不會載
 歐洲經濟區、英國和瑞士的處理依據：雲端存檔是依你的要求提供服務，其中可能涉及健康的紀錄依你的同意處理；廣告依你的同意。
 
 # 兒童
-這款遊戲以上班族為對象，不是為 13 歲以下兒童設計，我們也不會刻意收集兒童的資料。若你所在國家規定更高的年齡，以當地規定為準。家長若發現孩子提供了資料，請聯絡我們刪除。
+這款遊戲以 18 歲以上的上班族為對象，不是為兒童或青少年設計，我們也不會刻意收集未滿 18 歲者的資料。家長或監護人若發現孩子提供了資料，請聯絡我們刪除。
 
 # 本網站
 本網站不使用 Cookie，也沒有廣告。首頁收據上的金額只在你的瀏覽器裡計算，不會傳出去。
@@ -106,7 +106,7 @@ On Android you can choose to watch an ad for coins. No ad is loaded before you t
 
 This is used to serve ads, measure them and prevent fraud. We never send your pay, bathroom records, mood answers, nickname or account to the ad service.
 
-Current test versions show only Google test ads. Before the public release shows real ads, it will ask for your consent where the law requires it, and you will be able to change your choice in the app. You can also reset or delete the advertising ID in Android settings.
+Each time you open the Android version, the app contacts Google to update your ad consent status and check whether it needs to ask you. No ad is loaded and nothing is shown at that point. Google receives your IP address and device information through this connection. The first time you tap to watch an ad, a Google consent message appears first if local law requires it. You can decline and still play the full game. You can still choose to watch ads for rewards, and those ads will not be personalized. Where a choice is required, you can change it at any time under Settings → Ad privacy choices. You can also reset or delete the advertising ID in Android settings. Test versions show only Google test ads.
 
 See [how Google uses data from sites or apps that use its services]({P}).
 
@@ -136,7 +136,7 @@ You can ask to see, correct, export or delete your data, and you can withdraw co
 Legal bases in the EEA, the UK and Switzerland: cloud save is a service you request, and any health-related records in it are processed with your consent. Ads rely on your consent.
 
 # Children
-This game is made for working adults. It is not directed at children under 13, and we do not knowingly collect their data. Where your country sets a higher age, that age applies. If you are a parent and your child has given us data, contact us and we will delete it.
+This game is made for working adults aged 18 and over. It is not directed at children or teenagers, and we do not knowingly collect data from anyone under 18. If you are a parent or guardian and your child has given us data, contact us and we will delete it.
 
 # This website
 This website uses no cookies and shows no ads. The amount on the home page receipt is calculated in your browser and is not sent anywhere.
@@ -176,7 +176,7 @@ Sur Android, vous pouvez choisir de regarder une pub pour gagner des pièces. Au
 
 Ces données servent à diffuser et mesurer les pubs et à prévenir la fraude. Nous n’envoyons jamais au service publicitaire votre salaire, vos passages aux toilettes, vos réponses d’humeur, votre pseudo ou votre compte.
 
-Les versions de test actuelles n’affichent que des pubs de test Google. Avant de diffuser de vraies pubs, la version publique demandera votre consentement là où la loi l’exige, et vous pourrez modifier votre choix dans l’application. Vous pouvez aussi réinitialiser ou supprimer l’identifiant publicitaire dans les paramètres Android.
+À chaque ouverture de la version Android, l’application contacte Google pour mettre à jour l’état de votre consentement publicitaire et vérifier s’il faut vous le demander. Aucune pub n’est chargée et rien ne s’affiche à ce moment-là. Google reçoit alors votre adresse IP et des informations sur l’appareil. La première fois que vous choisissez de regarder une pub, un message de consentement de Google s’affiche d’abord si la loi locale l’exige. Vous pouvez refuser et profiter de tout le jeu. Vous pourrez toujours choisir de regarder une pub pour une récompense ; ces pubs ne seront pas personnalisées. Là où un choix est requis, vous pouvez le modifier à tout moment dans Réglages → Choix de confidentialité des pubs. Vous pouvez aussi réinitialiser ou supprimer l’identifiant publicitaire dans les paramètres Android. Les versions de test n’affichent que des pubs de test Google.
 
 Voir [comment Google utilise les données des sites et applications partenaires]({P}).
 
@@ -206,7 +206,7 @@ Vous pouvez demander l’accès, la rectification, l’export ou la suppression 
 Bases légales dans l’EEE, au Royaume-Uni et en Suisse : la sauvegarde est un service que vous demandez, et les données éventuellement liées à la santé qu’elle contient sont traitées avec votre consentement. La publicité repose sur votre consentement.
 
 # Enfants
-Ce jeu s’adresse aux adultes qui travaillent. Il n’est pas destiné aux enfants de moins de 13 ans et nous ne collectons pas sciemment leurs données. Si votre pays fixe un âge plus élevé, c’est cet âge qui s’applique. Parents, si votre enfant nous a transmis des données, contactez-nous pour les supprimer.
+Ce jeu s’adresse aux adultes qui travaillent, âgés de 18 ans et plus. Il n’est pas destiné aux enfants ni aux adolescents, et nous ne collectons pas sciemment les données de personnes de moins de 18 ans. Parents ou tuteurs, si votre enfant nous a transmis des données, contactez-nous pour les supprimer.
 
 # Ce site
 Ce site n’utilise pas de cookies et n’affiche pas de pub. Le montant du ticket de la page d’accueil est calculé dans votre navigateur et n’est envoyé nulle part.
@@ -246,7 +246,7 @@ Android 版では、希望する場合だけ広告を見てコインを受け取
 
 これらは広告の配信、効果測定、不正防止に使われます。給料、トイレの記録、気分の回答、ニックネーム、アカウントを広告サービスへ送ることはありません。
 
-現在のテスト版では、Google のテスト広告だけを表示します。公開版で実際の広告を表示する前に、法律で必要な地域では同意を確認し、アプリ内で選択を変更できるようにします。Android の設定で広告 ID をリセットまたは削除することもできます。
+Android 版を開くたびに、Google に接続して広告の同意状況を更新し、同意の確認が必要かどうかを調べます。この時点では広告を読み込まず、同意画面も表示しません。この通信により、Google は IP アドレスと端末情報を受け取ります。初めて広告を見るボタンを押したとき、現地の法律で必要な場合は、先に Google の同意画面を表示します。同意しなくてもゲームはすべて遊べます。その後も、希望すれば広告を見て報酬を受け取れます。その広告はパーソナライズされません。選択の提供が必要な地域では、「設定 → 広告のプライバシー設定」でいつでも変更できます。Android の設定で広告 ID をリセットまたは削除することもできます。テスト版では Google のテスト広告だけを表示します。
 
 [Google サービスを使用するサイトやアプリから収集した情報の Google による使用]({P})もご覧ください。
 
@@ -276,7 +276,7 @@ Android 版では、希望する場合だけ広告を見てコインを受け取
 EEA、英国、スイスでの法的根拠：クラウドセーブはご希望に応じて提供するサービスであり、健康に関する可能性のある記録は同意に基づいて処理します。広告は同意に基づきます。
 
 # お子様について
-このゲームは働く大人に向けたものです。13 歳未満のお子様を対象としておらず、お子様のデータを意図的に収集することもありません。お住まいの国でより高い年齢が定められている場合は、その年齢に従います。お子様がデータを提供したことに気づいた保護者の方は、ご連絡ください。削除します。
+このゲームは 18 歳以上の働く大人に向けたものです。お子様や 10 代の未成年の方を対象としておらず、18 歳未満の方のデータを意図的に収集することもありません。お子様がデータを提供したことに気づいた保護者の方は、ご連絡ください。削除します。
 
 # 本サイト
 本サイトは Cookie を使用せず、広告もありません。トップページのレシートの金額はブラウザ内だけで計算し、どこにも送信しません。
@@ -316,7 +316,7 @@ Android 버전에서는 원할 때만 광고를 보고 코인을 받을 수 있�
 
 이 정보는 광고 게재, 성과 측정, 부정행위 방지에 사용됩니다. 급여, 화장실 기록, 기분 답변, 닉네임, 계정은 광고 서비스에 보내지 않습니다.
 
-현재 테스트 버전은 Google 테스트 광고만 표시합니다. 정식 버전에서 실제 광고를 표시하기 전에, 법으로 필요한 지역에서는 먼저 동의를 묻고 앱에서 선택을 바꿀 수 있게 합니다. Android 설정에서 광고 ID를 재설정하거나 삭제할 수도 있습니다.
+Android 버전을 열 때마다 앱이 Google에 연결해 광고 동의 상태를 업데이트하고 동의를 물어야 하는지 확인합니다. 이때는 광고를 불러오지 않고 동의 화면도 표시하지 않습니다. 이 연결로 Google은 IP 주소와 기기 정보를 받습니다. 광고 보기 버튼을 처음 누를 때 현지 법으로 필요하면 Google 동의 화면이 먼저 나타납니다. 동의하지 않아도 게임을 모두 즐길 수 있습니다. 그 뒤에도 원하면 광고를 보고 보상을 받을 수 있으며, 이때 광고는 맞춤형으로 제공되지 않습니다. 선택권 제공이 필요한 지역에서는 ‘설정 → 광고 개인정보 설정’에서 언제든지 바꿀 수 있습니다. Android 설정에서 광고 ID를 재설정하거나 삭제할 수도 있습니다. 테스트 버전은 Google 테스트 광고만 표시합니다.
 
 [Google 서비스를 사용하는 사이트 또는 앱의 정보를 Google이 사용하는 방식]({P})을 확인하세요.
 
@@ -346,7 +346,7 @@ Android 버전에서는 원할 때만 광고를 보고 코인을 받을 수 있�
 유럽경제지역(EEA), 영국, 스위스의 처리 근거: 클라우드 저장은 이용자의 요청에 따라 제공하는 서비스이며, 건강과 관련될 수 있는 기록은 동의에 따라 처리합니다. 광고는 동의에 근거합니다.
 
 # 아동
-이 게임은 직장인을 위한 것입니다. 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 데이터를 고의로 수집하지 않습니다. 거주 국가에서 더 높은 나이를 정한 경우 그 기준을 따릅니다. 자녀가 데이터를 제공한 사실을 알게 된 보호자께서는 연락해 주시면 삭제하겠습니다.
+이 게임은 만 18세 이상의 직장인을 위한 것입니다. 어린이나 청소년을 대상으로 하지 않으며, 만 18세 미만인 사람의 데이터를 고의로 수집하지 않습니다. 자녀가 데이터를 제공한 사실을 알게 된 보호자께서는 연락해 주시면 삭제하겠습니다.
 
 # 이 웹사이트
 이 웹사이트는 쿠키를 사용하지 않으며 광고도 없습니다. 첫 화면 영수증의 금액은 브라우저 안에서만 계산되고 어디에도 전송되지 않습니다.
@@ -653,7 +653,7 @@ SUPPORT={
 ## 忘記停止計時怎麼辦？
 結算後按「修正時間」，或到紀錄頁編輯那一筆。
 ## 看完廣告沒有拿到偷薪幣？
-廣告要看到可以領獎才算完成，每天限一次。確實看完卻沒入帳，請來信告訴我們大約的時間。
+廣告出現獲得獎勵的提示才算完成。每種廣告獎勵都有每日次數上限，按鈕下方會顯示。確實看完卻沒入帳，請來信告訴我們大約的時間。
 ## 怎麼刪除帳號？
 請看[刪除帳號與資料](@delete)。''',
 'en':f'''Questions, ideas or a bug to report? Email us.
@@ -671,7 +671,7 @@ Export a backup on the old phone in Settings → Backups & data, then restore it
 ## I forgot to stop the timer. What now?
 Tap “Adjust time” on the receipt, or edit the entry in History.
 ## I watched an ad but got no coins
-The ad counts once it says the reward is granted, and there is one per day. If you finished it and got nothing, email us the approximate time.
+The ad must show that the reward was earned. Each ad offer has a daily limit, shown below its button. If you finished it and got nothing, email us the approximate time.
 ## How do I delete my account?
 See [Delete account and data](@delete).''',
 'fr':f'''Une question, une idée ou un bug à signaler ? Écrivez-nous.
@@ -689,7 +689,7 @@ Exportez une sauvegarde dans Réglages → Sauvegardes et données sur l’ancie
 ## J’ai oublié d’arrêter le chrono
 Touchez « Corriger la durée » sur le ticket, ou modifiez l’entrée dans le Journal.
 ## J’ai regardé une pub sans recevoir de pièces
-La pub compte lorsqu’elle indique que la récompense est accordée, une fois par jour. Si vous l’avez terminée sans rien recevoir, écrivez-nous l’heure approximative.
+La pub doit indiquer que la récompense est obtenue. Chaque offre a une limite quotidienne, indiquée sous son bouton. Si vous l’avez terminée sans rien recevoir, écrivez-nous l’heure approximative.
 ## Comment supprimer mon compte ?
 Voir [Supprimer le compte et les données](@delete).''',
 'ja':f'''ご質問、ご提案、不具合の報告は、メールでお送りください。
@@ -707,7 +707,7 @@ Voir [Supprimer le compte et les données](@delete).''',
 ## タイマーを止め忘れました
 レシートの「時間を修正」を押すか、記録画面でその記録を編集してください。
 ## 広告を見たのにコインが届きません
-広告に報酬獲得の表示が出ると完了で、1 日 1 回までです。最後まで見ても届かない場合は、おおよその時刻をメールでお知らせください。
+広告に報酬獲得の表示が出ると完了です。広告報酬の種類ごとに 1 日の回数上限があり、ボタンの下に表示されます。最後まで見ても届かない場合は、おおよその時刻をメールでお知らせください。
 ## アカウントを削除するには？
 [アカウントとデータの削除](@delete)をご覧ください。''',
 'ko':f'''질문, 제안, 오류 신고는 이메일로 보내 주세요.
@@ -725,6 +725,6 @@ Voir [Supprimer le compte et les données](@delete).''',
 ## 타이머 끄는 것을 잊었어요
 영수증에서 ‘시간 수정’을 누르거나 기록 화면에서 해당 기록을 편집하세요.
 ## 광고를 봤는데 코인이 들어오지 않았어요
-광고에 보상 지급 표시가 나와야 완료되며 하루 한 번입니다. 끝까지 봤는데도 받지 못했다면 대략적인 시각을 이메일로 알려 주세요.
+광고에 보상 지급 표시가 나와야 완료됩니다. 광고 보상 종류마다 하루 횟수 한도가 있으며 버튼 아래에 표시됩니다. 끝까지 봤는데도 받지 못했다면 대략적인 시각을 이메일로 알려 주세요.
 ## 계정을 삭제하려면?
 [계정 및 데이터 삭제](@delete)를 확인하세요.'''}
